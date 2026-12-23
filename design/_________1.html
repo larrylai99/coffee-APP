@@ -1,0 +1,627 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手沖沖煮儀式引導 — Reserve Atelier</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="536dee2fc1325018===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'copper-accent': '#B8734B',
+        'alabaster': '#FAF8F5',
+        'light-primary': '#00402A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005A3C',
+        'light-on-primary-container': '#85CFA9',
+        'light-secondary': '#8C4F2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEAE82',
+        'light-on-secondary-container': '#79401C',
+        'light-tertiary': '#602420',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7D3A35',
+        'light-on-tertiary-container': '#FFAAA2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181C1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D8DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F0',
+        'light-surface-container': '#ECEFEA',
+        'light-surface-container-high': '#E6E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181C1A',
+        'light-surface-variant': '#DBE5DC',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7972',
+        'light-outline-variant': '#BFC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#8BD6AF',
+        'dark-primary': '#8BD6AF',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#005A3C',
+        'dark-on-primary-container': '#85CFA9',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532202',
+        'dark-secondary-container': '#723A17',
+        'dark-on-secondary-container': '#F5A67A',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#571D1A',
+        'dark-tertiary-container': '#7D3A35',
+        'dark-on-tertiary-container': '#FFAAA2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181C1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BFC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#1D6B4B',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Azeret Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-xl': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '400' }],
+        'mono-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@500;600&amp;family=Overpass:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: 'Overpass', 'Noto Sans TC', sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: 'Fraunces', 'Noto Serif TC', serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0" aria-hidden="true">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12 2L14.39 8.26L21 9.27L16.5 13.14L17.82 19.73L12 16.27L6.18 19.73L7.5 13.14L3 9.27L9.61 8.26L12 2Z"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">RESERVE ATELIER</span>
+          <h1 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">手沖沖煮儀式</h1>
+        </div>
+      </div>
+
+      <button id="open-params-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="調整粉水比例與參數" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+      </button>
+    </header>
+
+    <!-- Main Ritual Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Active Bean & Dripper Context -->
+      <section aria-label="單品豆與濾杯選擇" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">衣索比亞 耶加雪菲 日曬</h2>
+          <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">淺中焙</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">白桃 · 佛手柑 · 蜂蜜餘韻 · 使用 V60 陶瓷濾杯</p>
+
+        <!-- Cup Size Filter Chips -->
+        <div class="flex items-center gap-gutter-sm pt-gutter-xs" role="group" aria-label="選擇沖煮杯數">
+          <button id="cup-1-btn" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">單人份 · 18g</span>
+          </button>
+          <button id="cup-2-btn" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">雙人份 · 30g</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Hero Timer & Live Target Water Card -->
+      <section aria-label="手沖計時儀表" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <!-- Atmospheric Ritual Visual -->
+        <div class="relative rounded overflow-hidden border border-light-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5txvENKn1mUF23k12W-bDRCYW732Mbc-1pP0SjPd9SFC-a9sl6bzCIXQWyu958GVTUpc9pQpqmXX7qYZMn_AYVuKUkbQMekCTDuyzgtkJ4DXczI-plQOeYCwG3pK-Gaj8r00194gAHG8I8CNNyEoGCB13bQKN1Ja2Nx4Yoyfkt_qpMKHz3okP5SQB9BREXeQ4ica4h1TO5zviQl7MP-m8nA8x-J6hRGtvU_vFc5eZbUGOeVM3jmY_ZARS" alt="手沖壺穩定注水進入白色 V60 陶瓷濾杯" class="w-full h-36 object-cover" data-stitch-original-src="c38df746340fdde6===../../images/v60_copper_ritual.jpg">
+          <div class="absolute top-gutter-sm left-gutter-sm px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span id="stage-badge-text" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">準備階段 · 預熱濾紙</span>
+          </div>
+        </div>
+
+        <!-- Large Typographic Timer & Water Target -->
+        <div class="grid grid-cols-2 gap-gutter-md items-end pt-gutter-xs">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">經過時間</span>
+            <div id="timer-display" class="font-mono text-mono-xl-mobile text-light-on-surface tabular-nums" data-design-text-token="mono-xl-mobile">00:00</div>
+          </div>
+          <div class="flex flex-col items-end gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">目前目標注水量</span>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span id="water-target-display" class="font-mono text-mono-xl-mobile text-light-primary tabular-nums" data-design-text-token="mono-xl-mobile">40</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">/ <span id="total-water-label">288</span>ml</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Segment Stage Progress Bar -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="grid grid-cols-4 gap-gutter-xs" aria-hidden="true">
+            <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="prog-0" class="h-full bg-light-primary w-0 transition-colors duration-state-change"></div>
+            </div>
+            <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="prog-1" class="h-full bg-light-primary w-0 transition-colors duration-state-change"></div>
+            </div>
+            <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="prog-2" class="h-full bg-light-primary w-0 transition-colors duration-state-change"></div>
+            </div>
+            <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="prog-3" class="h-full bg-light-primary w-0 transition-colors duration-state-change"></div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between font-mono text-mono-sm text-light-outline tabular-nums">
+            <span data-design-text-token="mono-sm">00:00</span>
+            <span data-design-text-token="mono-sm">00:45</span>
+            <span data-design-text-token="mono-sm">01:30</span>
+            <span data-design-text-token="mono-sm">02:30</span>
+          </div>
+        </div>
+
+        <!-- Primary Timer Controls -->
+        <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <button id="toggle-timer-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span id="toggle-timer-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>
+            <span id="toggle-timer-label" data-design-text-token="label-lg">開始沖煮儀式</span>
+          </button>
+
+          <button id="reset-timer-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="重新設定計時器" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">refresh</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Step-by-step Pour Timeline -->
+      <section aria-label="分段注水引導" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">注水節奏指南</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">點選可預覽各階段</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm" id="steps-list">
+          <!-- Step 1 -->
+          <div role="button" tabindex="0" data-step-index="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="step-card rounded bg-light-surface-container-lowest border border-light-primary p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change cursor-pointer">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 rounded-full bg-light-primary shrink-0" aria-hidden="true"></span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">悶蒸喚醒</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">00:00 – 00:45 · 40ml</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">
+              由中心緩慢畫圓注入 40ml 熱水，均勻浸潤粉層並釋放氣體。
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div role="button" tabindex="0" data-step-index="1" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="step-card rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant shrink-0" aria-hidden="true"></span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">第一段主注水</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">00:45 – 01:30 · 160ml</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              以穩定細水柱同心圓注水至 160ml，帶出明亮的白桃與佛手柑酸質。
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div role="button" tabindex="0" data-step-index="2" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="step-card rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant shrink-0" aria-hidden="true"></span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">第二段注水</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">01:30 – 02:05 · 288ml</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              放慢流速維持粉床水位，溫柔補水至總水量 288ml，提升蜂蜜甜感。
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div role="button" tabindex="0" data-step-index="3" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="step-card rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-2 h-2 rounded-full bg-light-outline-variant shrink-0" aria-hidden="true"></span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">靜置萃取出杯</h3>
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">02:05 – 02:30 · 完成</span>
+            </header>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              待濾杯內咖啡液完全滴濾後移開濾杯，輕搖分享壺使風味均勻融合。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compact Recipe Parameters Strip -->
+      <section aria-label="沖煮配方參數" class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">配方參數總覽</h2>
+          <button id="inline-params-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">
+            <span data-design-text-token="label-sm">調整粉水比例</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">咖啡粉量</span>
+            <span id="param-coffee" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">18g</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">粉水比例</span>
+            <span id="param-ratio" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1:16</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">理想水溫</span>
+            <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">92°C</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">研磨刻度</span>
+            <span class="font-body text-body-md text-light-on-surface font-semibold" data-design-text-token="body-md">中細</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Gear Shop Link Card -->
+      <section aria-label="推薦手沖器具" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">本儀式使用器具</h2>
+        <a href="../gear-detail/GearDetail.html?gear=kettle" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7GHattB45nQGLrP_2426MOLqPmvW2WCQH6YLOrxROZD33rikL-_ukYzJ9lSIOkDLWt2mcFCM2RZHWHGs0G7oFjqwCp_p-0gnEjxHN65iSx5C5wWINIleYuFstAgKzy3APFf4FrEcqs7UIXcjj30GkHfsjaKU3M2S1U7wIoTZLlEiLnAnk6enfk1X3szepbah9nADHzWXyit22f8Ibz5A_zEfIc47wwoN1hyeXiWCY96qMR2A5nhiQzUi_" alt="典藏霧黑手沖銅壺" class="w-16 h-16 rounded object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="8ef6eb44a4a2d53f===../../images/kettle_gear_thumb.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">RESERVE 質感選物</span>
+            <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">典藏手沖銅壺 600ml</h3>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">NT$ 2,680 · 查看器具規格</p>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell (Shared 5-Tab Bar) -->
+    <nav aria-label="主導覽列" class="sticky bottom-0 w-full z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../explore-home/ExploreHome.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">探索</span>
+        </a>
+        <a href="../bean-journal/BeanJournal.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_cafe</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">豆單</span>
+        </a>
+        <a href="../pour-over-ritual/PourOverRitual.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">coffee_maker</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">手沖</span>
+        </a>
+        <a href="../gear-shop/GearShop.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">選物</span>
+        </a>
+        <a href="../bag-checkout/BagCheckout.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">購物袋</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Expandable Recipe Parameters Sheet (Modal Drawer) -->
+    <div id="params-backdrop" class="hidden fixed inset-0 z-30 bg-light-on-surface/40 flex items-end justify-center">
+      <div role="dialog" aria-modal="true" aria-labelledby="params-sheet-title" class="w-full max-w-md bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="params-sheet-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">調整沖煮比例</h2>
+          <button id="close-params-btn" type="button" aria-label="關閉參數設定" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">粉水比例</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-ratio="15" class="ratio-option py-2 rounded-full border border-light-outline-variant font-mono text-mono-sm text-light-on-surface hover:bg-light-surface-container-low">1:15 濃郁</button>
+            <button type="button" data-ratio="16" class="ratio-option py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm">1:16 平衡</button>
+            <button type="button" data-ratio="17" class="ratio-option py-2 rounded-full border border-light-outline-variant font-mono text-mono-sm text-light-on-surface hover:bg-light-surface-container-low">1:17 清亮</button>
+          </div>
+        </div>
+
+        <button id="apply-params-btn" type="button" class="w-full py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">套用配方參數</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const beanPresets = {
+        yirgacheffe: { title: '衣索比亞 耶加雪菲 日曬', roast: '淺中焙', notes: '白桃 · 佛手柑 · 蜂蜜餘韻 · 使用 V60 陶瓷濾杯', ratio: 16 },
+        geisha: { title: '巴拿馬 翡翠莊園 藝伎', roast: '淺焙', notes: '茉莉花 · 香檸檬 · 水蜜桃茶感 · 使用 V60 陶瓷濾杯', ratio: 16 },
+        sumatra: { title: '蘇門答臘 曼特寧 典藏', roast: '深焙', notes: '雪松木質 · 黑巧克力 · 焦糖厚實 · 使用 V60 陶瓷濾杯', ratio: 14 }
+      };
+
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const beanKey = params.get('bean') || localStorage.getItem('reserve_active_bean');
+        if (beanKey && beanPresets[beanKey]) {
+          const preset = beanPresets[beanKey];
+          const beanHeading = document.querySelector('main section h2');
+          const beanRoast = document.querySelector('main section span.font-mono');
+          const beanNotes = document.querySelector('main section p.font-body');
+          if (beanHeading) beanHeading.textContent = preset.title;
+          if (beanRoast) beanRoast.textContent = preset.roast;
+          if (beanNotes) beanNotes.textContent = preset.notes;
+        }
+      } catch (e) {}
+
+      const stages = [
+        { name: '悶蒸喚醒 · 預熱濕潤', start: 0, end: 45, waterRatio: 40 / 288 },
+        { name: '第一段主注水 · 帶出花果香', start: 45, end: 90, waterRatio: 160 / 288 },
+        { name: '第二段尾段注水 · 平衡甜感', start: 90, end: 125, waterRatio: 1.0 },
+        { name: '靜置萃取出杯 · 準備享用', start: 125, end: 150, waterRatio: 1.0 }
+      ];
+
+      let coffeeGrams = 18;
+      let brewRatio = 16;
+      let elapsed = 0;
+      let timerId = null;
+
+      const timerDisplay = document.getElementById('timer-display');
+      const waterTargetDisplay = document.getElementById('water-target-display');
+      const totalWaterLabel = document.getElementById('total-water-label');
+      const stageBadgeText = document.getElementById('stage-badge-text');
+      const toggleBtn = document.getElementById('toggle-timer-btn');
+      const toggleIcon = document.getElementById('toggle-timer-icon');
+      const toggleLabel = document.getElementById('toggle-timer-label');
+      const resetBtn = document.getElementById('reset-timer-btn');
+      const stepCards = document.querySelectorAll('.step-card');
+      const paramCoffee = document.getElementById('param-coffee');
+      const paramRatio = document.getElementById('param-ratio');
+
+      function formatTime(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, '0');
+        const s = String(sec % 60).padStart(2, '0');
+        return m + ':' + s;
+      }
+
+      function updateUI() {
+        const totalWater = coffeeGrams * brewRatio;
+        totalWaterLabel.textContent = String(totalWater);
+        paramCoffee.textContent = coffeeGrams + 'g';
+        paramRatio.textContent = '1:' + brewRatio;
+        timerDisplay.textContent = formatTime(elapsed);
+
+        let activeIdx = 0;
+        for (let i = 0; i < stages.length; i++) {
+          if (elapsed >= stages[i].start) activeIdx = i;
+        }
+
+        const activeStage = stages[activeIdx];
+        const targetWater = Math.round(totalWater * activeStage.waterRatio);
+        waterTargetDisplay.textContent = String(targetWater);
+        stageBadgeText.textContent = elapsed === 0 && !timerId ? '準備階段 · 預熱濾紙' : activeStage.name;
+
+        for (let i = 0; i < 4; i++) {
+          const bar = document.getElementById('prog-' + i);
+          if (elapsed >= stages[i].end) {
+            bar.style.width = '100%';
+          } else if (elapsed > stages[i].start) {
+            const pct = ((elapsed - stages[i].start) / (stages[i].end - stages[i].start)) * 100;
+            bar.style.width = Math.min(100, Math.max(8, pct)) + '%';
+          } else {
+            bar.style.width = '0%';
+          }
+        }
+
+        stepCards.forEach((card, idx) => {
+          const dot = card.querySelector('span.rounded-full');
+          if (idx === activeIdx) {
+            card.classList.remove('border-light-outline-variant');
+            card.classList.add('border-light-primary');
+            if (dot) {
+              dot.classList.remove('bg-light-outline-variant');
+              dot.classList.add('bg-light-primary');
+            }
+          } else {
+            card.classList.remove('border-light-primary');
+            card.classList.add('border-light-outline-variant');
+            if (dot) {
+              dot.classList.remove('bg-light-primary');
+              dot.classList.add('bg-light-outline-variant');
+            }
+          }
+        });
+      }
+
+      function stopTimer() {
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+        toggleIcon.textContent = 'play_arrow';
+        toggleLabel.textContent = elapsed > 0 ? '繼續沖煮計時' : '開始沖煮儀式';
+      }
+
+      toggleBtn.addEventListener('click', function () {
+        if (timerId) {
+          stopTimer();
+        } else {
+          if (elapsed >= 150) elapsed = 0;
+          toggleIcon.textContent = 'pause';
+          toggleLabel.textContent = '暫停計時';
+          timerId = setInterval(function () {
+            elapsed += 1;
+            if (elapsed >= 150) {
+              elapsed = 150;
+              updateUI();
+              stopTimer();
+              toggleLabel.textContent = '重新開始儀式';
+              return;
+            }
+            updateUI();
+          }, 1000);
+          updateUI();
+        }
+      });
+
+      resetBtn.addEventListener('click', function () {
+        stopTimer();
+        elapsed = 0;
+        updateUI();
+      });
+
+      stepCards.forEach(function (card, idx) {
+        card.addEventListener('click', function () {
+          elapsed = stages[idx].start;
+          updateUI();
+        });
+      });
+
+      const cup1Btn = document.getElementById('cup-1-btn');
+      const cup2Btn = document.getElementById('cup-2-btn');
+      function setCupSelection(grams, activeBtn, inactiveBtn) {
+        coffeeGrams = grams;
+        activeBtn.setAttribute('aria-pressed', 'true');
+        activeBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+        inactiveBtn.setAttribute('aria-pressed', 'false');
+        inactiveBtn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+        updateUI();
+      }
+      cup1Btn.addEventListener('click', function () { setCupSelection(18, cup1Btn, cup2Btn); });
+      cup2Btn.addEventListener('click', function () { setCupSelection(30, cup2Btn, cup1Btn); });
+
+      // Parameter Sheet
+      const paramsBackdrop = document.getElementById('params-backdrop');
+      const openParamsBtn = document.getElementById('open-params-btn');
+      const inlineParamsBtn = document.getElementById('inline-params-btn');
+      const closeParamsBtn = document.getElementById('close-params-btn');
+      const applyParamsBtn = document.getElementById('apply-params-btn');
+      const ratioBtns = document.querySelectorAll('.ratio-option');
+
+      function openSheet() { paramsBackdrop.classList.remove('hidden'); }
+      function closeSheet() { paramsBackdrop.classList.add('hidden'); }
+
+      openParamsBtn.addEventListener('click', openSheet);
+      inlineParamsBtn.addEventListener('click', openSheet);
+      closeParamsBtn.addEventListener('click', closeSheet);
+      applyParamsBtn.addEventListener('click', closeSheet);
+
+      ratioBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          brewRatio = Number(btn.getAttribute('data-ratio'));
+          ratioBtns.forEach(function (b) {
+            b.className = 'ratio-option py-2 rounded-full border border-light-outline-variant font-mono text-mono-sm text-light-on-surface hover:bg-light-surface-container-low';
+          });
+          btn.className = 'ratio-option py-2 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm';
+          updateUI();
+        });
+      });
+
+      updateUI();
+    })();
+  </script>
+
+
+</body></html>

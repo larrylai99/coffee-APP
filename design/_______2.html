@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>購物袋結帳頁 — Reserve Atelier</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="536dee2fc1325018===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'copper-accent': '#B8734B',
+        'alabaster': '#FAF8F5',
+        'light-primary': '#00402A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005A3C',
+        'light-on-primary-container': '#85CFA9',
+        'light-secondary': '#8C4F2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEAE82',
+        'light-on-secondary-container': '#79401C',
+        'light-tertiary': '#602420',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7D3A35',
+        'light-on-tertiary-container': '#FFAAA2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181C1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D8DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F0',
+        'light-surface-container': '#ECEFEA',
+        'light-surface-container-high': '#E6E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181C1A',
+        'light-surface-variant': '#DBE5DC',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7972',
+        'light-outline-variant': '#BFC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#8BD6AF',
+        'dark-primary': '#8BD6AF',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#005A3C',
+        'dark-on-primary-container': '#85CFA9',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532202',
+        'dark-secondary-container': '#723A17',
+        'dark-on-secondary-container': '#F5A67A',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#571D1A',
+        'dark-tertiary-container': '#7D3A35',
+        'dark-on-tertiary-container': '#FFAAA2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181C1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BFC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#1D6B4B',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Azeret Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-xl': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '400' }],
+        'mono-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@500;600&amp;family=Overpass:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: 'Overpass', 'Noto Sans TC', sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: 'Fraunces', 'Noto Serif TC', serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Focused Checkout Header (Task Flow: Back Button, No Root Tabs) -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../gear-detail/GearDetail.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="返回器具規格詳情" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <h1 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">購物袋結帳</h1>
+
+      <span class="w-11 h-11 shrink-0" aria-hidden="true"></span>
+    </header>
+
+    <!-- Main Checkout Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Order Items Section -->
+      <section aria-label="選購器具清單" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">選購清單</h2>
+          <span id="bag-items-count" class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">2 件器物</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Item 1: Copper Kettle -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7GHattB45nQGLrP_2426MOLqPmvW2WCQH6YLOrxROZD33rikL-_ukYzJ9lSIOkDLWt2mcFCM2RZHWHGs0G7oFjqwCp_p-0gnEjxHN65iSx5C5wWINIleYuFstAgKzy3APFf4FrEcqs7UIXcjj30GkHfsjaKU3M2S1U7wIoTZLlEiLnAnk6enfk1X3szepbah9nADHzWXyit22f8Ibz5A_zEfIc47wwoN1hyeXiWCY96qMR2A5nhiQzUi_" alt="典藏手沖銅壺 600ml" class="w-20 h-20 rounded object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="8ef6eb44a4a2d53f===../../images/kettle_gear_thumb.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-baseline justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">典藏手沖銅壺</h3>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">600ml 霧黑古銅</span>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 2,680</span>
+                <div class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant px-1 py-0.5" role="group" aria-label="典藏手沖銅壺數量">
+                  <button type="button" data-item="kettle" data-delta="-1" aria-label="減少典藏手沖銅壺數量" class="qty-btn inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                  </button>
+                  <span id="qty-kettle" class="w-6 text-center font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">1</span>
+                  <button type="button" data-item="kettle" data-delta="1" aria-label="增加典藏手沖銅壺數量" class="qty-btn inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2: V60 Ceramic Dripper -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7eE62pimhP661fGHJbtecUOqTGLaegRrP2g0MQQcThFtQE9map6OlpLD3mX7HAnbDJZrmtAJBOSUUKKFhhd0C2KHkI4cZ6AMGXUROlXs9R6otZBhDGF6mifeU9U-4wCS0cYnfnU7Tovjcqlrkax0UXzUAhgN2L44I1Cr0RRQ28tMBc7iwkpTecKbK-xq843sESmI8daqF-tA0cCRhN4lL_U1NYDb9rQRVRfxGOs2rLjF8z_oJVeD0JVbLbMqgPQ" alt="V60 陶瓷濾杯組" class="w-20 h-20 rounded object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="600a212502a10ee0===../../images/dripper_ceramic_thumb.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-baseline justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">V60 陶瓷濾杯組</h3>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1–2 人份 · 有田燒</span>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 1,180</span>
+                <div class="inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant px-1 py-0.5" role="group" aria-label="V60 陶瓷濾杯組數量">
+                  <button type="button" data-item="dripper" data-delta="-1" aria-label="減少 V60 陶瓷濾杯組數量" class="qty-btn inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                  </button>
+                  <span id="qty-dripper" class="w-6 text-center font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">1</span>
+                  <button type="button" data-item="dripper" data-delta="1" aria-label="增加 V60 陶瓷濾杯組數量" class="qty-btn inline-flex items-center justify-center w-7 h-7 rounded-full text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Fulfillment Method -->
+      <section aria-label="取貨與配送方式" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">取貨方式</h2>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="選擇取貨或配送方式">
+          <button type="button" data-fulfillment="pickup" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="fulfillment-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">門市自取 · 免運</span>
+          </button>
+          <button type="button" data-fulfillment="delivery" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="fulfillment-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">宅配寄送 · NT$ 120</span>
+          </button>
+        </div>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span id="fulfillment-title" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Reserve Atelier 信義旗艦門市</span>
+            <span id="fulfillment-badge" class="font-label text-label-sm text-light-secondary shrink-0" data-design-text-token="label-sm">今日備妥</span>
+          </div>
+          <p id="fulfillment-desc" class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">
+            台北市信義區松高路 18 號 1F · 14:00 後可於吧台領取。
+          </p>
+        </article>
+      </section>
+
+      <!-- Payment Method -->
+      <section aria-label="付款方式" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">付款方式</h2>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-sm">加密結帳</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm" role="group" aria-label="選擇付款工具">
+          <button type="button" data-payment="applepay" aria-pressed="true" class="payment-btn rounded bg-light-surface-container-lowest border-2 border-light-primary p-gutter-md flex flex-col items-start gap-gutter-xs text-left transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">contactless</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Apple Pay</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">一鍵快速授權</span>
+          </button>
+
+          <button type="button" data-payment="card" aria-pressed="false" class="payment-btn rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left hover:border-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">credit_card</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">信用卡</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">•••• 4821</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Order Summary -->
+      <section aria-label="金額明細">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">商品小計</span>
+            <span id="summary-subtotal" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">NT$ 3,860</span>
+          </div>
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">典藏禮盒包裝</span>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">免費</span>
+          </div>
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">配送費用</span>
+            <span id="summary-shipping" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">NT$ 0</span>
+          </div>
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between gap-gutter-sm">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">應付總計</span>
+            <span id="summary-total" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 3,860</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Checkout CTA -->
+      <section aria-label="確認付款行動">
+        <button id="checkout-submit-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+          <span id="checkout-btn-label" data-design-text-token="label-lg">確認付款 NT$ 3,860</span>
+        </button>
+      </section>
+
+      <!-- Order Confirmation Feedback -->
+      <p id="checkout-feedback" role="status" aria-live="polite" class="hidden rounded bg-light-surface-container-low border border-light-primary p-gutter-md font-body text-body-md text-light-primary text-center text-balance" data-design-text-token="body-md">
+        訂單已成立（編號 #RA20261210），我們將為您備妥典藏手沖器物。
+      </p>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell (Shared 5-Tab Bar) -->
+    <nav aria-label="主導覽列" class="sticky bottom-0 w-full z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../explore-home/ExploreHome.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">探索</span>
+        </a>
+        <a href="../bean-journal/BeanJournal.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_cafe</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">豆單</span>
+        </a>
+        <a href="../pour-over-ritual/PourOverRitual.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">coffee_maker</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">手沖</span>
+        </a>
+        <a href="../gear-shop/GearShop.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">選物</span>
+        </a>
+        <a href="../bag-checkout/BagCheckout.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">購物袋</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const prices = { kettle: 2680, dripper: 1180 };
+      const counts = { kettle: 1, dripper: 1 };
+      let shipping = 0;
+
+      const backLink = document.querySelector('header a');
+      if (backLink) {
+        backLink.addEventListener('click', function (e) {
+          if (window.history.length > 1) {
+            e.preventDefault();
+            window.history.back();
+          }
+        });
+      }
+
+      try {
+        const saved = JSON.parse(localStorage.getItem('reserve_bag') || '{}');
+        if (saved.kettle && Number(saved.kettle) > 0) counts.kettle = Math.min(9, Number(saved.kettle));
+        if (saved.dripper && Number(saved.dripper) > 0) counts.dripper = Math.min(9, Number(saved.dripper));
+      } catch (e) {}
+
+      const itemsCountEl = document.getElementById('bag-items-count');
+      const subtotalEl = document.getElementById('summary-subtotal');
+      const shippingEl = document.getElementById('summary-shipping');
+      const totalEl = document.getElementById('summary-total');
+      const btnLabelEl = document.getElementById('checkout-btn-label');
+      const submitBtn = document.getElementById('checkout-submit-btn');
+      const feedbackEl = document.getElementById('checkout-feedback');
+
+      function formatNTD(val) {
+        return 'NT$ ' + val.toLocaleString('en-US');
+      }
+
+      function updateTotals() {
+        const totalItems = counts.kettle + counts.dripper;
+        const subtotal = counts.kettle * prices.kettle + counts.dripper * prices.dripper;
+        const total = subtotal + shipping;
+        itemsCountEl.textContent = totalItems + ' 件器物';
+        subtotalEl.textContent = formatNTD(subtotal);
+        shippingEl.textContent = formatNTD(shipping);
+        totalEl.textContent = formatNTD(total);
+        btnLabelEl.textContent = '確認付款 ' + formatNTD(total);
+      }
+
+      document.querySelectorAll('.qty-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const item = btn.getAttribute('data-item');
+          const delta = Number(btn.getAttribute('data-delta'));
+          if (!item || !counts[item]) return;
+          const next = counts[item] + delta;
+          if (next >= 1 && next <= 9) {
+            counts[item] = next;
+            document.getElementById('qty-' + item).textContent = String(next);
+            updateTotals();
+          }
+        });
+      });
+
+      const fulfillmentTitle = document.getElementById('fulfillment-title');
+      const fulfillmentBadge = document.getElementById('fulfillment-badge');
+      const fulfillmentDesc = document.getElementById('fulfillment-desc');
+
+      document.querySelectorAll('.fulfillment-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const mode = chip.getAttribute('data-fulfillment');
+          document.querySelectorAll('.fulfillment-chip').forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'fulfillment-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'fulfillment-chip inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+
+          if (mode === 'delivery') {
+            shipping = 120;
+            fulfillmentTitle.textContent = '黑貓低溫 / 常溫宅配';
+            fulfillmentBadge.textContent = '2–3 個工作天';
+            fulfillmentDesc.textContent = '台北市大安區敦化南路二段 97 號 5F · 出貨後將傳送物流追蹤碼。';
+          } else {
+            shipping = 0;
+            fulfillmentTitle.textContent = 'Reserve Atelier 信義旗艦門市';
+            fulfillmentBadge.textContent = '今日備妥';
+            fulfillmentDesc.textContent = '台北市信義區松高路 18 號 1F · 14:00 後可至典藏吧台領取。';
+          }
+          updateTotals();
+        });
+      });
+
+      document.querySelectorAll('.payment-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.payment-btn').forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.className = 'payment-btn rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-start gap-gutter-xs text-left hover:border-light-primary transition-colors duration-state-change';
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.className = 'payment-btn rounded bg-light-surface-container-lowest border-2 border-light-primary p-gutter-md flex flex-col items-start gap-gutter-xs text-left transition-colors duration-state-change';
+        });
+      });
+
+      submitBtn.addEventListener('click', function () {
+        feedbackEl.classList.remove('hidden');
+        btnLabelEl.textContent = '已完成下單';
+      });
+    })();
+  </script>
+
+
+</body></html>

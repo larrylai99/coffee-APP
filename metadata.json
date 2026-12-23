@@ -1,0 +1,6 @@
+{
+  "name": "Reserve Atelier",
+  "description": "精品單品咖啡與手沖儀式體驗應用程式：探索季節典藏吧台、瀏覽產區微批次豆單風味誌、啟動分段 V60 手沖計時引導，並選購職人手沖器物。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>單品豆風味誌 — Reserve Atelier</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="536dee2fc1325018===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'copper-accent': '#B8734B',
+        'alabaster': '#FAF8F5',
+        'light-primary': '#00402A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005A3C',
+        'light-on-primary-container': '#85CFA9',
+        'light-secondary': '#8C4F2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEAE82',
+        'light-on-secondary-container': '#79401C',
+        'light-tertiary': '#602420',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7D3A35',
+        'light-on-tertiary-container': '#FFAAA2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181C1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D8DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F0',
+        'light-surface-container': '#ECEFEA',
+        'light-surface-container-high': '#E6E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181C1A',
+        'light-surface-variant': '#DBE5DC',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7972',
+        'light-outline-variant': '#BFC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#8BD6AF',
+        'dark-primary': '#8BD6AF',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#005A3C',
+        'dark-on-primary-container': '#85CFA9',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532202',
+        'dark-secondary-container': '#723A17',
+        'dark-on-secondary-container': '#F5A67A',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#571D1A',
+        'dark-tertiary-container': '#7D3A35',
+        'dark-on-tertiary-container': '#FFAAA2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181C1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BFC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#1D6B4B',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Azeret Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-xl': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '400' }],
+        'mono-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@500;600&amp;family=Overpass:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: 'Overpass', 'Noto Sans TC', sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: 'Fraunces', 'Noto Serif TC', serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0" aria-hidden="true">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12 2L14.39 8.26L21 9.27L16.5 13.14L17.82 19.73L12 16.27L6.18 19.73L7.5 13.14L3 9.27L9.61 8.26L12 2Z"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">RESERVE ATELIER</span>
+          <h1 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">單品豆風味誌</h1>
+        </div>
+      </div>
+
+      <button id="cupping-guide-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="開啟風味品鑑指南" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+      </button>
+    </header>
+
+    <!-- Main Journal Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Editorial Intro & Flavor Filter Chips -->
+      <section aria-label="風味分類篩選" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">本季產區微批次</h2>
+          <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">2026 WINTER</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          嚴選單一莊園小批次生豆，記錄每款豆子的海拔、處理法與手沖風味曲線。
+        </p>
+
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pt-gutter-xs" role="group" aria-label="依風味調性篩選">
+          <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">全部產區</span>
+          </button>
+          <button type="button" data-filter="floral" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">花果香調</span>
+          </button>
+          <button type="button" data-filter="dark" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">深焙醇厚</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Seasonal Reserve Card -->
+      <section aria-label="本月典藏推薦">
+        <article data-category="floral" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bean-item rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="relative rounded overflow-hidden border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvEVz1up367NFzAzJ1lT2ZBirNR-CQgwj0kVsnasu3kM5sRdRrFP5z6zq2iefr0gA991n10X2mDMOw_buViuCxMo3_vd1XMGJkHbHg3Fc_SBTM3SzVQcGpUIxn8k1gh0gulfiKItJX3tzAADI8h3FY-Zfsenh3rTO5K3MxmGpsYH7RE_JkcVefbvTXqjWNdlL4cqfRLtHwqRij_H1YavSm7c_M-ceWdg8SLWjqdCvLzwBZaEK-jpIEaw" alt="衣索比亞耶加雪菲日曬典藏豆袋與杯測匙" class="w-full h-40 object-cover" data-stitch-original-src="a38983de2da35301===../../images/bean_yirgacheffe.jpg">
+            <span class="absolute top-gutter-sm left-gutter-sm px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">
+              典藏首選 · 日曬處理
+            </span>
+          </div>
+
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">衣索比亞 耶加雪菲</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">白桃 · 佛手柑 · 蜂蜜餘韻</p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">2,050m</span>
+          </header>
+
+          <!-- 3-Attribute Tasting Profile Bars -->
+          <div class="grid grid-cols-3 gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">酸質</span>
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">4/5</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full bg-light-secondary w-4/5"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">甜感</span>
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">5/5</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full bg-light-primary w-full"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">醇厚</span>
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">3/5</span>
+              </div>
+              <div class="h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                <div class="h-full bg-light-primary w-3/5"></div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 680</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">250g · 淺中焙</span>
+            </div>
+            <button type="button" data-bean-id="yirgacheffe" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="open-bean-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">coffee_maker</span>
+              <span data-design-text-token="label-lg">查看手沖配方</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Curated Single-Origin Collection -->
+      <section aria-label="單品豆風味選錄" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">產區風味檔案</h2>
+          <span id="bean-count-label" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">共 3 款單品</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm" id="bean-list">
+          <!-- Bean 1: Panama Geisha -->
+          <div role="button" tabindex="0" data-category="floral" data-bean-id="geisha" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bean-item open-bean-btn rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDaT26iRxq8UIDbV6peQEwexSDs5jFoUUuspUzxideliilmdYa5E9-uIhf2M0bT0V2cPq8z3hp2TnQTobqLN-77jxsEitU_s5GkjJe6eqSlNSEMATCGMUXGSAIV-ts8ctg8NweB2lKI0tL0wiYyQIrrZ0VDqQL3M_kzIxR1v7-ideW7iu35i7yOUrImeA2fhEEm0xzdleRTnVrO9TDxYAIZMwRY-jGF1tK7Bv0TE23caBNotz0" alt="巴拿馬翡翠莊園藝伎咖啡豆" class="w-16 h-16 rounded object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="8bb069ea0ce3798c===../../images/bean_geisha.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-baseline justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">巴拿馬 翡翠莊園 藝伎</h3>
+                <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">淺焙</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">茉莉花 · 香檸檬 · 水蜜桃茶感</p>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">NT$ 1,280 · 150g</span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">水洗 · 1,750m</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bean 2: Sumatra Mandheling -->
+          <div role="button" tabindex="0" data-category="dark" data-bean-id="sumatra" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bean-item open-bean-btn rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_HIyC8bhq9QHeNDSnVWkIAMn4yZ3z7LxBVEnY98CbauVTK75mUkWsQ_hnaG0dXd7JpqnYJ5lQXvFy9RahiKjW8gMptyhgEEPsNZerO9zCS7n3StEDrM2tHqyuoALHYuzB3wSkiNqCE-71061AD8dPuOaSMYPqQVj2lzWCnmqN4pIqHd5yiQtPwx2VVgyvp6m02vHh7GGIgszn6bzVbXzvAgEJ9LY1GFZvPkca3d-NLOVDZIY" alt="蘇門答臘曼特寧典藏咖啡豆" class="w-16 h-16 rounded object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="6f2e2ebff6e8f2a4===../../images/bean_sumatra.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <div class="flex items-baseline justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">蘇門答臘 曼特寧 典藏</h3>
+                <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">深焙</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">雪松木質 · 黑巧克力 · 焦糖厚實</p>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">NT$ 580 · 250g</span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">濕刨 · 1,400m</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell (Shared 5-Tab Bar) -->
+    <nav aria-label="主導覽列" class="sticky bottom-0 w-full z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../explore-home/ExploreHome.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">探索</span>
+        </a>
+        <a href="../bean-journal/BeanJournal.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_cafe</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">豆單</span>
+        </a>
+        <a href="../pour-over-ritual/PourOverRitual.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">coffee_maker</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">手沖</span>
+        </a>
+        <a href="../gear-shop/GearShop.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">選物</span>
+        </a>
+        <a href="../bag-checkout/BagCheckout.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">購物袋</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Tasting Note & Recommended Recipe Sheet -->
+    <div id="bean-sheet-backdrop" class="hidden fixed inset-0 z-30 bg-light-on-surface/40 flex items-end justify-center">
+      <div role="dialog" aria-modal="true" aria-labelledby="sheet-bean-title" class="w-full max-w-md bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="sheet-bean-origin" class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">衣索比亞 · 2,050m</span>
+            <h2 id="sheet-bean-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">衣索比亞 耶加雪菲</h2>
+          </div>
+          <button id="close-bean-sheet" type="button" aria-label="關閉風味詳情" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <p id="sheet-bean-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          日曬乾燥帶出熟透白桃與蜂蜜香氣，尾韻綿長清甜。建議使用 V60 濾杯保留明亮層次。
+        </p>
+
+        <div class="grid grid-cols-3 gap-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">建議粉水比</span>
+            <span id="sheet-bean-ratio" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1:16</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">建議水溫</span>
+            <span id="sheet-bean-temp" class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">92°C</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">總萃取時間</span>
+            <span id="sheet-bean-time" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">02:30</span>
+          </div>
+        </div>
+
+        <button id="apply-bean-recipe-btn" type="button" class="w-full py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">套用此豆單手沖儀式</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const beanData = {
+        yirgacheffe: {
+          origin: '衣索比亞 · 日曬 · 2,050m',
+          title: '衣索比亞 耶加雪菲',
+          desc: '日曬乾燥帶出熟透白桃與蜂蜜香氣，尾韻綿長清甜。建議使用 V60 濾杯保留明亮層次。',
+          ratio: '1:16',
+          temp: '92°C',
+          time: '02:30'
+        },
+        geisha: {
+          origin: '巴拿馬 · 水洗 · 1,750m',
+          title: '巴拿馬 翡翠莊園 藝伎',
+          desc: '高海拔水洗處理呈現細緻茉莉花香與香檸檬酸質，入口如烏龍茶般絲滑乾淨。',
+          ratio: '1:16',
+          temp: '93°C',
+          time: '02:20'
+        },
+        sumatra: {
+          origin: '蘇門答臘 · 濕刨法 · 1,400m',
+          title: '蘇門答臘 曼特寧 典藏',
+          desc: '傳統濕刨法賦予沉穩雪松木質與黑巧克力醇厚度，建議降低水溫減少苦澀感。',
+          ratio: '1:14',
+          temp: '88°C',
+          time: '02:45'
+        }
+      };
+
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const beanItems = document.querySelectorAll('.bean-item');
+      const beanCountLabel = document.getElementById('bean-count-label');
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const filter = chip.getAttribute('data-filter');
+          filterChips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'filter-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'filter-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+
+          let visibleCount = 0;
+          beanItems.forEach(function (item) {
+            const cat = item.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              item.classList.remove('hidden');
+              visibleCount += 1;
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+          beanCountLabel.textContent = '共 ' + visibleCount + ' 款單品';
+        });
+      });
+
+      const backdrop = document.getElementById('bean-sheet-backdrop');
+      const closeBtn = document.getElementById('close-bean-sheet');
+      const applyBtn = document.getElementById('apply-bean-recipe-btn');
+      const originEl = document.getElementById('sheet-bean-origin');
+      const titleEl = document.getElementById('sheet-bean-title');
+      const descEl = document.getElementById('sheet-bean-desc');
+      const ratioEl = document.getElementById('sheet-bean-ratio');
+      const tempEl = document.getElementById('sheet-bean-temp');
+      const timeEl = document.getElementById('sheet-bean-time');
+
+      let activeBeanId = 'yirgacheffe';
+
+      document.querySelectorAll('.open-bean-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const id = btn.getAttribute('data-bean-id') || 'yirgacheffe';
+          const info = beanData[id];
+          if (!info) return;
+          activeBeanId = id;
+          originEl.textContent = info.origin;
+          titleEl.textContent = info.title;
+          descEl.textContent = info.desc;
+          ratioEl.textContent = info.ratio;
+          tempEl.textContent = info.temp;
+          timeEl.textContent = info.time;
+          backdrop.classList.remove('hidden');
+        });
+      });
+
+      function closeSheet() { backdrop.classList.add('hidden'); }
+      closeBtn.addEventListener('click', closeSheet);
+      applyBtn.addEventListener('click', function () {
+        try { localStorage.setItem('reserve_active_bean', activeBeanId); } catch (e) {}
+        window.location.href = '../pour-over-ritual/PourOverRitual.html?bean=' + encodeURIComponent(activeBeanId);
+      });
+      document.getElementById('cupping-guide-btn').addEventListener('click', function () {
+        activeBeanId = 'yirgacheffe';
+        backdrop.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

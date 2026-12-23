@@ -1,0 +1,483 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>手沖器具質感選物商店 — Reserve Atelier</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="536dee2fc1325018===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'copper-accent': '#B8734B',
+        'alabaster': '#FAF8F5',
+        'light-primary': '#00402A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#005A3C',
+        'light-on-primary-container': '#85CFA9',
+        'light-secondary': '#8C4F2A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEAE82',
+        'light-on-secondary-container': '#79401C',
+        'light-tertiary': '#602420',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7D3A35',
+        'light-on-tertiary-container': '#FFAAA2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181C1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D8DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F0',
+        'light-surface-container': '#ECEFEA',
+        'light-surface-container-high': '#E6E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181C1A',
+        'light-surface-variant': '#DBE5DC',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7972',
+        'light-outline-variant': '#BFC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#8BD6AF',
+        'dark-primary': '#8BD6AF',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#005A3C',
+        'dark-on-primary-container': '#85CFA9',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532202',
+        'dark-secondary-container': '#723A17',
+        'dark-on-secondary-container': '#F5A67A',
+        'dark-tertiary': '#FFB3AC',
+        'dark-on-tertiary': '#571D1A',
+        'dark-tertiary-container': '#7D3A35',
+        'dark-on-tertiary-container': '#FFAAA2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181C1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BFC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#1D6B4B',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Overpass"', 'sans-serif'],
+        'body': ['"Overpass"', 'sans-serif'],
+        'label': ['"Overpass"', 'sans-serif'],
+        'mono': ['"Azeret Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-xl': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '400' }],
+        'mono-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'mono-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@500;600&amp;family=Overpass:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    body {
+      font-family: 'Overpass', 'Noto Sans TC', sans-serif;
+    }
+    .font-headline, .font-display {
+      font-family: 'Fraunces', 'Noto Serif TC', serif;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col relative">
+
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary shrink-0" aria-hidden="true">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12 2L14.39 8.26L21 9.27L16.5 13.14L17.82 19.73L12 16.27L6.18 19.73L7.5 13.14L3 9.27L9.61 8.26L12 2Z"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">RESERVE ATELIER</span>
+          <h1 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">手沖器具選物</h1>
+        </div>
+      </div>
+
+      <button id="bag-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="檢視購物袋" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+        <span id="bag-count-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-sm flex items-center justify-center tabular-nums">0</span>
+      </button>
+    </header>
+
+    <!-- Main Boutique Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Editorial Intro & Category Filter Chips -->
+      <section aria-label="器具分類篩選" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">職人手工沖煮器物</h2>
+          <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0" data-design-text-token="mono-sm">ATELIER</span>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          以霧面黑與古銅質感打造日常儀式感，每件器物皆可搭配專屬手沖配方。
+        </p>
+
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pt-gutter-xs" role="group" aria-label="依器具類別篩選">
+          <button type="button" data-gear-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="gear-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">全部器具</span>
+          </button>
+          <button type="button" data-gear-filter="pour" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="gear-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">壺具與濾杯</span>
+          </button>
+          <button type="button" data-gear-filter="precision" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="gear-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">磨豆與計量</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Instrument Card -->
+      <section aria-label="本季主推手沖器具">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7GHattB45nQGLrP_2426MOLqPmvW2WCQH6YLOrxROZD33rikL-_ukYzJ9lSIOkDLWt2mcFCM2RZHWHGs0G7oFjqwCp_p-0gnEjxHN65iSx5C5wWINIleYuFstAgKzy3APFf4FrEcqs7UIXcjj30GkHfsjaKU3M2S1U7wIoTZLlEiLnAnk6enfk1X3szepbah9nADHzWXyit22f8Ibz5A_zEfIc47wwoN1hyeXiWCY96qMR2A5nhiQzUi_" alt="典藏手沖銅壺 600ml" class="w-24 h-24 rounded object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="8ef6eb44a4a2d53f===../../images/kettle_gear_thumb.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">RESERVE 限量選物</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">典藏手沖銅壺 600ml</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">
+                極細鵝頸壺嘴，穩定垂直注水柱。
+              </p>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 2,680</span>
+            <button type="button" data-gear-id="kettle" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="quick-add-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+              <span data-design-text-token="label-lg">加入購物袋</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 2-Column Curated Gear Grid -->
+      <section aria-label="手沖器物一覽" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">全系列選物</h2>
+          <span id="gear-count-label" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">共 4 件器物</span>
+        </div>
+
+        <div class="grid grid-cols-2 items-stretch gap-gutter-sm" id="gear-grid">
+          <!-- Gear 1: V60 Ceramic Dripper -->
+          <div role="button" tabindex="0" data-gear-cat="pour" data-gear-id="dripper" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="gear-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7eE62pimhP661fGHJbtecUOqTGLaegRrP2g0MQQcThFtQE9map6OlpLD3mX7HAnbDJZrmtAJBOSUUKKFhhd0C2KHkI4cZ6AMGXUROlXs9R6otZBhDGF6mifeU9U-4wCS0cYnfnU7Tovjcqlrkax0UXzUAhgN2L44I1Cr0RRQ28tMBc7iwkpTecKbK-xq843sESmI8daqF-tA0cCRhN4lL_U1NYDb9rQRVRfxGOs2rLjF8z_oJVeD0JVbLbMqgPQ" alt="V60 陶瓷濾杯組" class="w-full aspect-square rounded object-cover border border-light-outline-variant" data-stitch-original-src="600a212502a10ee0===../../images/dripper_ceramic_thumb.jpg">
+            <div class="flex flex-col gap-gutter-xs px-gutter-xs pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">濾杯組</span>
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">V60 陶瓷濾杯組</h3>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">NT$ 1,180</span>
+            </div>
+          </div>
+
+          <!-- Gear 2: Manual Grinder -->
+          <div role="button" tabindex="0" data-gear-cat="precision" data-gear-id="grinder" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="gear-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrApjbp4DfEmcz0vENDnYRxM3My-fa7AibInZWKkUKyZ_U9LCEI3EAVqhHOoneYYIYHvOd1HjsoTpffVd9QSc1V6DwarzSTxECPT2OnxT2skaVoNC6W4rnm68T1_q2-EpT2O_RmV--Ut99Im5ernuqaZH8ydxkvHdTYcTwkFiHb0wH8_UVw8gK-vWOkJMz9-CUjqxSbY8qrig7gYzP8-aka8Qwcg_5ZbJ9cKeoJzQ-qDTbJbTLleN-p-oI83Bi-G" alt="職人手搖磨豆機" class="w-full aspect-square rounded object-cover border border-light-outline-variant" data-stitch-original-src="e1ed207ddaeb7b65===../../images/grinder_manual_thumb.jpg">
+            <div class="flex flex-col gap-gutter-xs px-gutter-xs pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">磨豆機</span>
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">職人手搖磨豆機</h3>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">NT$ 3,450</span>
+            </div>
+          </div>
+
+          <!-- Gear 3: Digital Scale -->
+          <div role="button" tabindex="0" data-gear-cat="precision" data-gear-id="scale" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="gear-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYtPPwqByIpznwjzzxUiQ8UIupGk6p5tr8fq45TF5aiSSlfGgNcroBxQRXbg9XAF9j4odtrHwggAfHxYYHxrpnQU0lD4P7lkn7uXxK9YzosExsOoi9WsPIWp-qNblNOzt9mBLKvwXxM-bAo6R4C4V__SiPqj5GYUuMkYC2ia4s93T64mjqbXm2oy55p2Ih7vG3tfZ6DgXdFjHCQtimKe4C3WXX9MkJVisev6WYnc_A6mjcUqxTyX5n1qJd40w" alt="極簡手沖電子秤" class="w-full aspect-square rounded object-cover border border-light-outline-variant" data-stitch-original-src="df83bf1609460f53===../../images/scale_digital_thumb.jpg">
+            <div class="flex flex-col gap-gutter-xs px-gutter-xs pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">電子秤</span>
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">極簡手沖電子秤</h3>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">NT$ 1,980</span>
+            </div>
+          </div>
+
+          <!-- Gear 4: Copper Kettle -->
+          <div role="button" tabindex="0" data-gear-cat="pour" data-gear-id="kettle" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="gear-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7GHattB45nQGLrP_2426MOLqPmvW2WCQH6YLOrxROZD33rikL-_ukYzJ9lSIOkDLWt2mcFCM2RZHWHGs0G7oFjqwCp_p-0gnEjxHN65iSx5C5wWINIleYuFstAgKzy3APFf4FrEcqs7UIXcjj30GkHfsjaKU3M2S1U7wIoTZLlEiLnAnk6enfk1X3szepbah9nADHzWXyit22f8Ibz5A_zEfIc47wwoN1hyeXiWCY96qMR2A5nhiQzUi_" alt="典藏手沖銅壺 600ml" class="w-full aspect-square rounded object-cover border border-light-outline-variant" data-stitch-original-src="8ef6eb44a4a2d53f===../../images/kettle_gear_thumb.jpg">
+            <div class="flex flex-col gap-gutter-xs px-gutter-xs pb-gutter-xs">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">手沖壺</span>
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">典藏手沖銅壺</h3>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">NT$ 2,680</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell (Shared 5-Tab Bar) -->
+    <nav aria-label="主導覽列" class="sticky bottom-0 w-full z-20 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 gap-gutter-xs">
+        <a href="../explore-home/ExploreHome.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">探索</span>
+        </a>
+        <a href="../bean-journal/BeanJournal.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_cafe</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">豆單</span>
+        </a>
+        <a href="../pour-over-ritual/PourOverRitual.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">coffee_maker</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">手沖</span>
+        </a>
+        <a href="../gear-shop/GearShop.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">選物</span>
+        </a>
+        <a href="../bag-checkout/BagCheckout.html" class="flex flex-col items-center justify-center gap-gutter-xs py-1 text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">購物袋</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Gear Spec & Add-to-Bag Sheet -->
+    <div id="gear-sheet-backdrop" class="hidden fixed inset-0 z-30 bg-light-on-surface/40 flex items-end justify-center">
+      <div role="dialog" aria-modal="true" aria-labelledby="sheet-gear-title" class="w-full max-w-md bg-light-surface-container-lowest border-t border-light-outline-variant rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="sheet-gear-tag" class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">RESERVE 質感選物</span>
+            <h2 id="sheet-gear-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">典藏手沖銅壺 600ml</h2>
+          </div>
+          <button id="close-gear-sheet" type="button" aria-label="關閉器具規格" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <p id="sheet-gear-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          304 不鏽鋼霧面黑塗層搭配古銅底座，6mm 極細壺嘴確保垂直注水流速穩定。
+        </p>
+
+        <div class="grid grid-cols-2 gap-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">材質規格</span>
+            <span id="sheet-gear-mat" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">不鏽鋼 · 古銅</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">售價</span>
+            <span id="sheet-gear-price" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">NT$ 2,680</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a id="sheet-detail-link" href="../gear-detail/GearDetail.html?gear=kettle" class="flex-1 py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-center font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">查看完整規格</span>
+          </a>
+          <button id="sheet-add-btn" type="button" class="flex-1 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">加入購物袋</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const gearData = {
+        kettle: {
+          tag: '手沖壺 · 600ml',
+          title: '典藏手沖銅壺 600ml',
+          desc: '304 不鏽鋼霧面黑塗層搭配古銅底座，6mm 極細壺嘴確保垂直注水流速穩定。',
+          mat: '不鏽鋼 · 古銅',
+          price: 'NT$ 2,680'
+        },
+        dripper: {
+          tag: '濾杯組 · 1–2 人份',
+          title: 'V60 陶瓷濾杯組',
+          desc: '有田燒高溫陶瓷保留萃取溫度，螺旋肋骨設計讓空氣順暢排出，帶出乾淨甜感。',
+          mat: '有田燒陶瓷 · 玻璃',
+          price: 'NT$ 1,180'
+        },
+        grinder: {
+          tag: '磨豆機 · 38 階微調',
+          title: '職人手搖磨豆機',
+          desc: 'CNC 精密切削不鏽鋼錐刀搭配胡桃木握柄，均勻研磨粒徑，減少細粉產生。',
+          mat: '陽極鋁合金 · 胡桃木',
+          price: 'NT$ 3,450'
+        },
+        scale: {
+          tag: '電子秤 · 0.1g 精度',
+          title: '極簡手沖電子秤',
+          desc: '內建自動計時與流速偵測，防水霧面機身搭配溫潤白光 LED 數字顯示。',
+          mat: '霧面 ABS · 矽膠墊',
+          price: 'NT$ 1,980'
+        }
+      };
+
+      let bagCount = 0;
+      let activeGearId = 'kettle';
+      const bagBtn = document.getElementById('bag-btn');
+      const bagBadge = document.getElementById('bag-count-badge');
+      const gearChips = document.querySelectorAll('.gear-chip');
+      const gearCards = document.querySelectorAll('.gear-card');
+      const gearCountLabel = document.getElementById('gear-count-label');
+
+      try {
+        const saved = JSON.parse(localStorage.getItem('reserve_bag') || '{}');
+        bagCount = Object.values(saved).reduce(function (sum, n) { return sum + (Number(n) || 0); }, 0);
+        if (bagCount > 0) {
+          bagBadge.textContent = String(bagCount);
+          bagBadge.classList.remove('hidden');
+        }
+      } catch (e) {}
+
+      bagBtn.addEventListener('click', function () {
+        window.location.href = '../bag-checkout/BagCheckout.html';
+      });
+
+      function incrementBag(id) {
+        const gearId = id || activeGearId || 'kettle';
+        bagCount += 1;
+        bagBadge.textContent = String(bagCount);
+        bagBadge.classList.remove('hidden');
+        try {
+          const bag = JSON.parse(localStorage.getItem('reserve_bag') || '{}');
+          bag[gearId] = (bag[gearId] || 0) + 1;
+          localStorage.setItem('reserve_bag', JSON.stringify(bag));
+        } catch (e) {}
+      }
+
+      gearChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const filter = chip.getAttribute('data-gear-filter');
+          gearChips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'gear-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'gear-chip shrink-0 inline-flex items-center px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change';
+
+          let visible = 0;
+          gearCards.forEach(function (card) {
+            const cat = card.getAttribute('data-gear-cat');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+              visible += 1;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+          gearCountLabel.textContent = '共 ' + visible + ' 件器物';
+        });
+      });
+
+      const backdrop = document.getElementById('gear-sheet-backdrop');
+      const closeBtn = document.getElementById('close-gear-sheet');
+      const sheetAddBtn = document.getElementById('sheet-add-btn');
+      const sheetDetailLink = document.getElementById('sheet-detail-link');
+      const tagEl = document.getElementById('sheet-gear-tag');
+      const titleEl = document.getElementById('sheet-gear-title');
+      const descEl = document.getElementById('sheet-gear-desc');
+      const matEl = document.getElementById('sheet-gear-mat');
+      const priceEl = document.getElementById('sheet-gear-price');
+
+      gearCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          const id = card.getAttribute('data-gear-id') || 'kettle';
+          window.location.href = '../gear-detail/GearDetail.html?gear=' + encodeURIComponent(id);
+        });
+      });
+
+      document.querySelectorAll('.quick-add-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          incrementBag(btn.getAttribute('data-gear-id'));
+          window.location.href = '../bag-checkout/BagCheckout.html';
+        });
+      });
+
+      function closeSheet() { backdrop.classList.add('hidden'); }
+      closeBtn.addEventListener('click', closeSheet);
+      sheetAddBtn.addEventListener('click', function () {
+        incrementBag(activeGearId);
+        closeSheet();
+      });
+    })();
+  </script>
+
+
+</body></html>

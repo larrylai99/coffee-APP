@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Reserve Atelier Brand & Botanical Surface Tokens */
+  --color-copper-accent: #B8734B;
+  --color-alabaster: #FAF8F5;
+  --color-primary: #00402A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #005A3C;
+  --color-on-primary-container: #85CFA9;
+  --color-secondary: #8C4F2A;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FEAE82;
+  --color-on-secondary-container: #79401C;
+  --color-tertiary: #602420;
+  --color-on-tertiary: #FFFFFF;
+  --color-surface: #F7FAF5;
+  --color-surface-dim: #D8DBD6;
+  --color-surface-lowest: #FFFFFF;
+  --color-surface-low: #F1F4F0;
+  --color-surface-container: #ECEFEA;
+  --color-surface-high: #E6E9E4;
+  --color-surface-highest: #E0E3DF;
+  --color-on-surface: #181C1A;
+  --color-surface-variant: #DBE5DC;
+  --color-on-surface-variant: #3F4943;
+  --color-outline: #6F7972;
+  --color-outline-variant: #BFC9C1;
+  --color-inverse-surface: #2D312E;
+  --color-inverse-on-surface: #EEF2ED;
+  --color-error: #BA1A1A;
+
+  /* Typography */
+  --font-display: "Fraunces", "Noto Serif TC", Georgia, serif;
+  --font-headline: "Fraunces", "Noto Serif TC", Georgia, serif;
+  --font-body: "Overpass", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+  --font-mono: "Azeret Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion */
+  --ease-atelier: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background-color: #F7FAF5;
+    color: #181C1A;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: #F7FAF5;
+    color: #181C1A;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.font-headline,
+.font-display {
+  font-family: var(--font-headline);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-up,
+  .animate-fade-in {
+    animation: none;
+  }
+}
