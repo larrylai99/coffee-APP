@@ -26,8 +26,14 @@ export function ExploreHomeView({
   onConfirmReservation,
 }: ExploreHomeViewProps) {
   const [sheetOpen, setSheetOpen] = useState(false);
-  const [selectedStoreId, setSelectedStoreId] = useState<string>(STORES[0].id);
-  const [temperature, setTemperature] = useState<'hot' | 'iced'>('hot');
+  const [selectedStoreId, setSelectedStoreId] = useState<string>(() =>
+    activeReservation && STORES.some((s) => s.id === activeReservation.storeId)
+      ? activeReservation.storeId
+      : STORES[0].id,
+  );
+  const [temperature, setTemperature] = useState<'hot' | 'iced'>(
+    () => activeReservation?.temperature ?? 'hot',
+  );
 
   const activeStore = STORES.find((s) => s.id === selectedStoreId) ?? STORES[0];
   const featuredGear = GEAR.slice(0, 2);

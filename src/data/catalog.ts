@@ -1,3 +1,10 @@
+import reserveBarHeroImg from '../assets/images/reserve_bar_hero_1798013114110.jpg';
+import v60CopperRitualImg from '../assets/images/v60_copper_ritual_1798013115174.jpg';
+import kettleImg from '../assets/images/kettle_gear_thumb_1798013114283.jpg';
+import dripperImg from '../assets/images/dripper_ceramic_thumb_1798013116219.jpg';
+import grinderImg from '../assets/images/grinder_manual_thumb_1798013115880.jpg';
+import scaleImg from '../assets/images/scale_digital_thumb_1798013116141.jpg';
+
 export type RouteView =
   | 'explore'
   | 'beans'
@@ -107,12 +114,12 @@ export interface Reservation {
 }
 
 export const IMAGES = {
-  reserveBarHero: '/src/assets/images/reserve_bar_hero_1798013114110.jpg',
-  v60CopperRitual: '/src/assets/images/v60_copper_ritual_1798013115174.jpg',
-  kettle: '/src/assets/images/kettle_gear_thumb_1798013114283.jpg',
-  dripper: '/src/assets/images/dripper_ceramic_thumb_1798013116219.jpg',
-  grinder: '/src/assets/images/grinder_manual_thumb_1798013115880.jpg',
-  scale: '/src/assets/images/scale_digital_thumb_1798013116141.jpg',
+  reserveBarHero: reserveBarHeroImg,
+  v60CopperRitual: v60CopperRitualImg,
+  kettle: kettleImg,
+  dripper: dripperImg,
+  grinder: grinderImg,
+  scale: scaleImg,
 } as const;
 
 export const STORES: StoreLocation[] = [

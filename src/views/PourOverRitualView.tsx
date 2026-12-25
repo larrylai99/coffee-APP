@@ -50,20 +50,21 @@ export function PourOverRitualView({
     setBrewRatio(bean.ratio);
   }, [bean.id, bean.ratio]);
 
-  // Real-time countdown/elapsed timer tick
+  // Real-time elapsed timer tick (keep state updater pure)
   useEffect(() => {
     if (!running) return;
     const id = window.setInterval(() => {
-      setElapsed((prev) => {
-        if (prev + 1 >= bean.totalSeconds) {
-          setRunning(false);
-          return bean.totalSeconds;
-        }
-        return prev + 1;
-      });
+      setElapsed((prev) => Math.min(bean.totalSeconds, prev + 1));
     }, 1000);
     return () => window.clearInterval(id);
   }, [running, bean.totalSeconds]);
+
+  // Stop timer once total brew duration is reached
+  useEffect(() => {
+    if (running && elapsed >= bean.totalSeconds) {
+      setRunning(false);
+    }
+  }, [running, elapsed, bean.totalSeconds]);
 
   const totalWater = coffeeGrams * brewRatio;
 
